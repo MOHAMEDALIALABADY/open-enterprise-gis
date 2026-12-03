@@ -1,0 +1,9 @@
+# Real passwords: never commit
+.env
+.env.*
+!.env.example
+
+# Editor and backup leftovers
+*.bak
+*.swp
+.DS_Store
